@@ -1,6 +1,6 @@
 ## Handlebars
 ## Handling Data
 ### Passing data to partials
-data is passed either by the global data object or by passing it directyl as options in the include tag.
+data is passed either by the global data object or by passing it directly as options in the include tag.
 
-{{> "modules/mymodule/mymodule" title="Today is Thursday" state="cloudy"}}
+`{{> "modules/mymodule/mymodule" title="Today is Thursday" state="cloudy"}}`
