@@ -39,5 +39,7 @@ All data should be placed in the module.data.js. Defined as Javascript Object.
 ### Passing options to the Javascript Plugin
 ...
 
+`<div class="mod_mymodule" data-init="mymodule" data-mymodule-options='["foo": "bar"]'>`
+
 ### Passing data to the Javascript Plugin
 ...
