@@ -37,7 +37,7 @@ In case you want to separate your module template you can add partials, this fil
 All data should be placed in the module.data.js. Defined as Javascript Object.
 
 ``javascript
-{
-  title: 'Module Title'
-}
+    {
+      title: 'Module Title'
+    }
 ``
