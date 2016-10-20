@@ -1,1 +1,3 @@
-what are pages.
+## Adding a page
+
+## Extending a page
