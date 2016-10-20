@@ -6,7 +6,7 @@ Available meta-data that is relevant to the index.
 | Key | Value | Description |
 | --- | ----- | ----------- |
 | title | String | Title of Module (does not affect sorting) |
-| hideFromListing | Boolean | show/hide from listing in index |
+| hideFromListing | Boolean | show/hide from listing in index, this may be relevant to modules that are not relevant for Integration or submodules that are not working without context |
 | jira | String | JIRA-Ticket ID |
 | feature | String | e.g. ??? |
 
