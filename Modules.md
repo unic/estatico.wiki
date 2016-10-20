@@ -1,6 +1,6 @@
 modules are ... and include a .hbs, .scss, .js .md and a data.js file.
 
-## Creating a module
+## Adding a module
 
 you can add a new module to your project by running the scaffold task
 
@@ -9,12 +9,12 @@ you can add a new module to your project by running the scaffold task
 - name your module, will be transformed to machine-code for filenames, classnames & pluginnames
 - decide wether you need a JS and a CSS file
 
-### scaffold template
+### Scaffold template
 
 when creating a new module using the scaffold task a template/boilerplate is used to create it. it is located here: `./source/modules/.scaffold`
 
-### manually adding a module
-if you prefer adding a module by yourself you need to add the following files in order to make it work:
+### Manually adding a module
+if you prefer adding a module by yourself you need to add the following files in order to make it work, use the scaffold template for cloning:
 
 | filename | description |
 | -------- | ----------- |
@@ -22,6 +22,8 @@ if you prefer adding a module by yourself you need to add the following files in
 | module.js | javascript boilerplate |
 | module.md | markdown file for preview documentation |
 | module.data.js | data structure of module |
+
+afterwards be sure to reference to according .js and .scss file in the ./source/assets/js/main.js and ./source/assets/css/main.scss
 
 
 ## Extending modules
