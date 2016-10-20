@@ -1,0 +1,1 @@
+you can create (static) mocks for a module.
