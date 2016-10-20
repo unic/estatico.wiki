@@ -1,4 +1,11 @@
-modules are ... and include a .hbs, .scss, .js .md and a data.js file.
+modules are ... & include a .hbs, .scss, .js .md and a data.js file.
+
+| filename | description |
+| -------- | ----------- |
+| module.hbs | handlebars template for the html output |
+| module.js | javascript boilerplate, initialized by the data-init="{{modulename}}" in the html output |
+| module.md | markdown file for preview documentation |
+| module.data.js | data structure of module, meta-informations & data |
 
 ## Adding a module
 
