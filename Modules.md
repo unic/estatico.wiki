@@ -13,3 +13,12 @@ you can add a new module to your project by running the scaffold task
 
 when creating a new module using the scaffold task a template/boilerplate is used to create it. it is located here: `./source/modules/.scaffold`
 
+### manually adding a module
+if you prefer adding a module by yourself you need to add the following files in order to make it work:
+
+| filename | description |
+| -------- | ----------- |
+| module.hbs | handlebars template |
+| module.js | javascript boilerplate |
+| module.md | markdown file for preview documentation |
+| module.data.js | data structure of module |
