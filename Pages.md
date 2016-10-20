@@ -17,5 +17,10 @@ When creating a new page using the scaffold task a template/boilerplate is used 
 ## Extending a page
 
 ## Adding modules
+In order to add created modules you have to do two things.
+
+1. require the data from the created module in the data.js of your page. e.g. modules.mymodule = requireNew('../../modules/mymodule/mymodule.data.js')
+2. include the module-template in the handlebars template. e.g. {{> "modules/mymodule/mymodule" modules.mymodule}} 
+
 ## Using layouts
 By default a page uses the layouts/layout file as base (except when you change the scaffold-template for pages).
