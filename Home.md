@@ -7,3 +7,5 @@ Welcome to the estatico wiki!
 * [Modules](modules)
 * [Mocks](mocks)
 * [Pages](pages)
+
+Link to estatico-demo-page
