@@ -1,3 +1,3 @@
 ## Handlebars
 ## Handling Data
-## Passing data to partials
+### Passing data to partials
