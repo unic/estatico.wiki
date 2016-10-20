@@ -12,7 +12,7 @@
 - name your page
 
 ### Scaffold template
-...
+When creating a new page using the scaffold task a template/boilerplate is used to clone it. it is located here: ./source/pages/.scaffold. in these template-files are placeholders that get replaced with your page name {{name}}. feel free to change the templates to your project-specific needs.
 
 ## Extending a page
 
