@@ -5,8 +5,11 @@ modules are ... and include a .hbs, .scss, .js .md and a data.js file.
 you can add a new module to your project by running the scaffold task
 
 `gulp scaffold`
-- > Module
-- > Name it
-- > Decide wether you need a JS and a CSS file
+- choose module
+- name your module
+- decide wether you need a JS and a CSS file
 
 ## scaffold template
+
+when creating a new module using the scaffold task a template/boilerplate is used to create it. it is located here: `./source/modules/.scaffold`
+
