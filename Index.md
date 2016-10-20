@@ -11,4 +11,4 @@ Available meta-data that is relevant to the index.
 | feature | String | e.g. ??? |
 
 ## Template
-Use the file index.hbs to change the output of the index-page.
+Use the file `source/index.hbs` to change the output of the index-page.
