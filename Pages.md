@@ -16,6 +16,9 @@ When creating a new page using the scaffold task a template/boilerplate is used 
 
 ## Extending a page
 
+### Meta data
+Data defined in the meta object of the page.data.js is mainly used for the index-page. please refer to [Index](index) for available options.
+
 ### Adding modules
 In order to add created modules you have to do two things.
 
