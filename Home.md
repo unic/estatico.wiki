@@ -8,4 +8,4 @@ Welcome to the estatico wiki!
 * [Mocks](mocks)
 * [Pages](pages)
 
-Link to estatico-demo-page
+Demo: [estatico](http://unic.github.io/estatico/)
