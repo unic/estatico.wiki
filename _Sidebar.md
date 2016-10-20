@@ -1,1 +1,1 @@
-> estatico is made by unic & the community.
+> estatico is made by unic & the community. feel free to give feedback and extend these documents
