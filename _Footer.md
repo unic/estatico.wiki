@@ -1,1 +1,1 @@
-[Back home](home)
+[Home](home)
