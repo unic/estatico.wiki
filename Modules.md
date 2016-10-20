@@ -18,15 +18,15 @@ you can add a new module to your project by running the scaffold task
 
 ### Scaffold template
 
-when creating a new module using the scaffold task a template/boilerplate is used to create it. it is located here: `./source/modules/.scaffold`. in these template-files are placeholders that get replaced with your module name {{name}}. feel free to change the templates to your project-specific needs.
+When creating a new module using the scaffold task a template/boilerplate is used to clone it. it is located here: `./source/modules/.scaffold`. in these template-files are placeholders that get replaced with your module name {{name}}. feel free to change the templates to your project-specific needs.
 
 ### Manually adding a module
-if you prefer adding a module by yourself you need to add the following files in order to make it work, use the scaffold template for cloning. be sure to add all necessary files (see above).
+If you prefer adding a module by yourself you need to add the following files in order to make it work, use the scaffold template for cloning. be sure to add all necessary files (see above).
 
-after cloning & changing the module to your needs be sure to reference the according *.js and *.scss file in the `./source/assets/js/main.js` and `./source/assets/css/main.scss`
+After cloning & changing the module to your needs be sure to reference the according *.js and *.scss file in the `./source/assets/js/main.js` and `./source/assets/css/main.scss`
 
 
 ## Extending modules
 
-### adding partials
-in case you want to separate your module template you can add partials, this files need to have a underscore suffix, e.g. `_list_item.hbs` - these files have no dependencies to a data.js file and a markdown file.
+### Adding partials
+In case you want to separate your module template you can add partials, this files need to have a underscore suffix, e.g. `_list_item.hbs` - these files have no dependencies to a data.js file and a markdown file.
