@@ -22,3 +22,9 @@ if you prefer adding a module by yourself you need to add the following files in
 | module.js | javascript boilerplate |
 | module.md | markdown file for preview documentation |
 | module.data.js | data structure of module |
+
+
+## Extending modules
+
+### adding partials
+in case you want to separate your module template you can add partials, this files need to have a underscore suffix, e.g. _list_item.hbs - these files have no dependencies to a data.js file and a markdown file.
