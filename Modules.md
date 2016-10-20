@@ -35,24 +35,3 @@ In case you want to separate your module template you can add partials, this fil
 
 ### Using Data
 All data should be placed in the module.data.js. Defined as Javascript Object.
-
-    
-    {
-      title: 'Module Title',
-      lead: 'This is a new module',
-      items: [
-        {
-          id: 1,
-          label: 'First'
-        },
-        {
-          id: 2,
-          label: 'Second'
-        },
-        {
-          id: 3,
-          label: 'Third'
-        }
-      ]
-    }
-    
