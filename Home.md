@@ -5,7 +5,6 @@ Welcome to the estatico wiki!
 * [Layouts](layouts)
 * [Mocks](mocks)
 * [Modules](modules)
-* [Mocks](mocks)
 * [Pages](pages)
 * [Templating](templating)
 
