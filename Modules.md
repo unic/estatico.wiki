@@ -14,7 +14,7 @@ you can add a new module to your project by running the scaffold task
 `gulp scaffold`
 - choose module
 - name your module, will be transformed to machine-code for filenames, classnames & pluginnames
-- decide wether you need a JS and a CSS file
+- decide wether you need a JS and a CSS file, creating these files does add references in the bundling main.js and main.scss files.
 
 ### Scaffold template
 
