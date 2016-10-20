@@ -7,4 +7,5 @@ Data is defined in a module, a page or in the global data object.
 - pages/page/page.data.js
 - modules/module/module.data.js
 
+# How is it used
 ...
