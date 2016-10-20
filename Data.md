@@ -1,0 +1,3 @@
+all data is stored in the global estatico object. that's it.
+
+more to come ...
