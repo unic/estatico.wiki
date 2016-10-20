@@ -1,4 +1,4 @@
-modules are ... & include a .hbs, .scss, .js .md and a data.js file.
+Modules are components or subcomponents that can be placed in your page or in another module. Examples are Navigation, Hero Image, Teaser or a Slideshow.
 
 | filename | description |
 | -------- | ----------- |
