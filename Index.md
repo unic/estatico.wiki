@@ -2,6 +2,7 @@ The index lists all pages, modules & styleguide elements. To control which item 
 
 ## Meta-Object
 Available meta-data that is relevant to the index.
+
 | Key | Value | Description |
 | --- | ----- | ----------- |
 | title | String | Title of Module (does not affect sorting) |
