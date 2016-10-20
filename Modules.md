@@ -37,9 +37,11 @@ In case you want to separate your module template you can add partials, this fil
 All data should be placed in the module.data.js. Defined as Javascript Object.
 
 ### Passing options to the Javascript Plugin
-...
+To overwrite default options of a modules javascript plugin, you can pass options with the data-{{modulename}}-options attribute.
 
 `<div class="mod_mymodule" data-init="mymodule" data-mymodule-options='["foo": "bar"]'>`
+
+All passed options are merged with the options defined in the Javascript plugin.
 
 ### Passing data to the Javascript Plugin
 ...
