@@ -1,6 +1,8 @@
 ## Handlebars
-## Handling Data
+...
 
+## Handling Data
+...
 ### Dynamic Partials
 In order to include partial based on data the handlebars helper dynamicPartial can be used. please follow the examples on this page: [Handlebars Page](../tree/develop/source/demo/pages/handlebars/handlebars.hbs)
 
