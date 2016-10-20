@@ -18,7 +18,7 @@ you can add a new module to your project by running the scaffold task
 
 ### Scaffold template
 
-when creating a new module using the scaffold task a template/boilerplate is used to create it. it is located here: `./source/modules/.scaffold`
+when creating a new module using the scaffold task a template/boilerplate is used to create it. it is located here: `./source/modules/.scaffold`. in these template-files are placeholders that get replaced with your module name {{name}}. feel free to change the templates to your project-specific needs.
 
 ### Manually adding a module
 if you prefer adding a module by yourself you need to add the following files in order to make it work, use the scaffold template for cloning. be sure to add all necessary files (see above).
