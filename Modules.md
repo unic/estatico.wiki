@@ -1,6 +1,8 @@
 Modules are components or subcomponents that can be placed in your page or in another module. Examples are Navigation, Hero Image, Teaser or a Slideshow.
 
-| filename | description |
+A module consists of the following files (by default):
+
+| File | Description |
 | -------- | ----------- |
 | module.hbs | handlebars template for the html output |
 | module.js | javascript boilerplate, initialized by the data-init="{{modulename}}" in the html output |
