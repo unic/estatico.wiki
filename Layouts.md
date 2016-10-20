@@ -7,7 +7,7 @@ Layout files are placed in `./source/layouts/*`
 ## Using Layouts on pages
 
 ## Content Blocks
+A layout can have multiple content-blocks acting as placeholders for ... in pages.
 
 ## Patterns
-
-other use-cases can be adding a nolayout.hbs with removed header/footer partials & different meta-tags.
+Other use-cases can be adding a nolayout.hbs with removed header/footer partials & different meta-tags.
