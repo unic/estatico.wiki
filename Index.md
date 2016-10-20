@@ -7,7 +7,7 @@ Available meta-data that is relevant to the index.
 | --- | ----- | ----------- |
 | title | String | Title of Module (does not affect sorting) |
 | hideFromListing | Boolean | show/hide from listing in index, this may be relevant to modules that are not relevant for Integration or submodules that are not working without context |
-| jira | String | JIRA-Ticket ID |
+| jira | String | JIRA-Ticket ID, the base can be edited in the index.hbs template. |
 | feature | String | e.g. ??? |
 
 ## Template
