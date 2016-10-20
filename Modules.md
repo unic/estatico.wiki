@@ -21,16 +21,9 @@ you can add a new module to your project by running the scaffold task
 when creating a new module using the scaffold task a template/boilerplate is used to create it. it is located here: `./source/modules/.scaffold`
 
 ### Manually adding a module
-if you prefer adding a module by yourself you need to add the following files in order to make it work, use the scaffold template for cloning:
+if you prefer adding a module by yourself you need to add the following files in order to make it work, use the scaffold template for cloning. be sure to add all necessary files (see above).
 
-| filename | description |
-| -------- | ----------- |
-| module.hbs | handlebars template |
-| module.js | javascript boilerplate |
-| module.md | markdown file for preview documentation |
-| module.data.js | data structure of module |
-
-afterwards be sure to reference to according .js and .scss file in the ./source/assets/js/main.js and ./source/assets/css/main.scss
+after cloning & changing the module to your needs be sure to reference the according *.js and *.scss file in the ./source/assets/js/main.js and ./source/assets/css/main.scss
 
 
 ## Extending modules
