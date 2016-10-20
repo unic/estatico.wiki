@@ -33,5 +33,5 @@ After cloning & changing the module to your needs be sure to reference the accor
 ### Adding partials
 In case you want to separate your module template you can add partials, this files need to have a underscore suffix, e.g. `_list_item.hbs` - these files have no dependencies to a data.js file and a markdown file.
 
-## Using Data
+### Using Data
 All data should be placed in the module.data.js. Defined as Javascript Object.
