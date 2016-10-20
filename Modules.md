@@ -30,6 +30,9 @@ After cloning & changing the module to your needs be sure to reference the accor
 
 ## Extending modules
 
+### Meta data
+Data defined in the meta object of the page.data.js is mainly used for the index-page. please refer to [Index](index) for available options.
+
 ### Adding partials
 In case you want to separate your module template you can add partials, this files need to have a underscore suffix, e.g. `_list_item.hbs` - these files have no dependencies to a data.js file and a markdown file.
 
