@@ -6,6 +6,7 @@ Layout files are placed in `./source/layouts/*`
 
 ## Using Layouts on pages
 
+## Content Blocks
 
 ## Patterns
 
