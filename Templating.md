@@ -29,7 +29,7 @@ To use precompiled Templates (bundled with the js-package) you need to do these 
 add references to your module.
 ```
 var templates = {
-    partial: require('./_module_partial.js.hbs')
+    somePartial: require('./_module_partial.js.hbs')
 };
 ```
 
@@ -41,7 +41,7 @@ var data = {
   label: 'estatico'
 }
 
-var templateOutput = templates.foo(data);
+var templateOutput = templates.somePartial(data);
 // output: <div class="module_partial">Hello estatico</div>
 ```
 
