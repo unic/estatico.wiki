@@ -16,8 +16,28 @@ Params: `{{> "modules/mymodule/mymodule" title="Today is Thursday" state="cloudy
 ## Precompiled Templates (JS)
 To use precompiled Templates (bundled with the js-package) you need to do these things:
 
-1. create a handlerbars file with this pattern `modulename_templatename.hbs.js` inside the module-folder.
-2. write your template using handlebars syntax. (todo: for extending handle-bars helper use ...)
-3. use your created template as this:
+1. create a handlerbars file with this pattern `_modulename_templatename.js.hbs` inside the module-folder.
+2. write your template using handlebars syntax. example: https://github.com/unic/estatico/blob/develop/source/demo/modules/slideshow/_slideshow_slide.js.hbs
 
 ### Using Precompiled template
+
+add references to your module.
+```
+var templates = {
+    foo: require('./_module_foo.js.hbs')
+};
+```
+
+requireing a handlebars template this way automatically makes it usable as handlebars-template inside your js-module.
+
+parse template with data
+```
+var data = {
+  title: 'foo',
+  text: 'bar'
+}
+
+var templateOutput = templates.foo(data);
+```
+
+an example can be seen in the slideshow-demo-module: https://github.com/unic/estatico/blob/develop/source/demo/modules/slideshow/slideshow.js#L6
