@@ -1,8 +1,8 @@
 ## Handlebars
-Handlebars is a Minimal Logic-less Templating Engine widely used on the web. Check [handlebarsjs.com](http://handlebarsjs.com/) for details and documentation. Unlike Jade (or Haml) the Engine does not use its own template-language. The developer has to write proper HTML with added template-variables & helpers. this concept brings total control to the output.
+Handlebars is a Minimal Logic-less Templating Engine widely used on the web. Check [handlebarsjs.com](http://handlebarsjs.com/) for details and documentation. Unlike Jade (or Haml) the Engine does not use its own template-language. The developer has to write proper HTML with added template-variables & helpers. This concept brings total control to the output.
 
 ## Parsing Data
-When rendering a page or a module the systems uses the .hbs file and the corresponding .data.js file to parse the item.
+When rendering a page or a module the system uses the .hbs file and the corresponding .data.js file to parse the item.
 
 ### Dynamic Partials
 In order to include partial based on data the handlebars helper dynamicPartial can be used. please follow the examples on this page: [Handlebars Page](../tree/develop/source/demo/pages/handlebars/handlebars.hbs)
