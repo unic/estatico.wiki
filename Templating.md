@@ -40,4 +40,5 @@ var data = {
 var templateOutput = templates.foo(data);
 ```
 
-an example can be seen in the slideshow-demo-module: https://github.com/unic/estatico/blob/develop/source/demo/modules/slideshow/slideshow.js#L6
+an example can be seen in the slideshow-demo-module: [slideshow.js#L6](https://github.com/unic/estatico/blob/develop/source/demo/modules/slideshow/slideshow.js#L6) and
+[slideshow.js#L104](https://github.com/unic/estatico/blob/develop/source/demo/modules/slideshow/slideshow.js#L104)
