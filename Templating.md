@@ -23,7 +23,7 @@ To use precompiled Templates (bundled with the js-package) you need to do these 
 
 ```
 <div class="module_partial">Hello {{label}}</div>
-
+```
 ### Using Precompiled template
 
 add references to your module.
