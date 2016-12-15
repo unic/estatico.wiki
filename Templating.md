@@ -19,3 +19,5 @@ To use precompiled Templates (bundled with the js-package) you need to do these 
 1. create a handlerbars file with this pattern `modulename_templatename.hbs.js` inside the module-folder.
 2. write your template using handlebars syntax. (todo: for extending handle-bars helper use ...)
 3. use your created template as this:
+
+### Using Precompiled template
