@@ -1,8 +1,9 @@
 ## Handlebars
-...
+Handlebars is a Minimal Templating Engine widely used on the web. check [handlebarsjs.com](http://handlebarsjs.com/) for details and documentation.
 
-## Handling Data
-...
+## Parsing Data
+When rendering a page or a module the systems uses the .hbs file and the corresponding .data.js file to parse the item.
+
 ### Dynamic Partials
 In order to include partial based on data the handlebars helper dynamicPartial can be used. please follow the examples on this page: [Handlebars Page](../tree/develop/source/demo/pages/handlebars/handlebars.hbs)
 
@@ -35,7 +36,6 @@ var templates = {
 
 require a handlebars template this way automatically makes it usable as handlebars-template inside your js-module.
 
-parse template with data
 ```
 var data = {
   label: 'estatico'
