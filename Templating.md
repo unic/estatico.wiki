@@ -19,7 +19,7 @@ To use precompiled Templates (bundled with the js-package) you need to do these 
 
 
 ### creating a js-template
-- create a handlerbars file with this pattern `_modulename_templatename.js.hbs` inside the module-folder.
+- create a handlerbars file with this pattern `_modulename_partial.js.hbs` inside the module-folder.
 - write your template using handlebars syntax. example: https://github.com/unic/estatico/blob/develop/source/demo/modules/slideshow/_slideshow_slide.js.hbs
 
 ```
