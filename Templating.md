@@ -13,7 +13,7 @@ Object: `{{> "modules/mymodule/mymodule" modules.mymodule}}`
 
 Params: `{{> "modules/mymodule/mymodule" title="Today is Thursday" state="cloudy"}}`
 
-### Precompiled Templates (JS)
+## Precompiled Templates (JS)
 To use precompiled Templates (bundled with the js-package) you need to do these things:
 
 1. create a handlerbars file with this pattern `modulename_templatename.hbs.js` inside the module-folder.
