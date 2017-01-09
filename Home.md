@@ -7,5 +7,6 @@ Welcome to the estatico wiki!
 * [Modules](modules)
 * [Pages](pages)
 * [Templating](templating)
+* [Webpack](webpack)
 
 Demo: [estatico](http://unic.github.io/estatico/)
